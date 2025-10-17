@@ -3,11 +3,11 @@ import json
 import google.generativeai as genai
 
 
-API_KEY = "AIzaSyCCTwqLWCyV_KQQmLzvP36Wikz0x5wDUX0"
+API_KEY = "API_KEY_HERE" #=================API KEY ŠEIT==================
 MODEL = "gemini-2.5-flash"
 TEMPERATURE = 0.3
 
-# Mapes
+
 INPUT_DIR = "sample_inputs"
 OUTPUT_DIR = "outputs"
 
